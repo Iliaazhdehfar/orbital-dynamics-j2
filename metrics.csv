@@ -1,0 +1,14 @@
+quantity,step_s,value
+raan_rate_numerical_deg_per_day,,-4.3167
+raan_rate_theory_deg_per_day,,-4.2987
+position_difference_after_1_day_km,,990.5
+Euler_error_km,5,14432.2
+Euler_error_km,10,10231.1
+Euler_error_km,20,8159.13
+Euler_error_km,40,18336.9
+Euler_error_km,80,30365.9
+RK4_error_km,5,1.06676e-05
+RK4_error_km,10,0.000208807
+RK4_error_km,20,0.00459426
+RK4_error_km,40,0.113733
+RK4_error_km,80,3.10841
